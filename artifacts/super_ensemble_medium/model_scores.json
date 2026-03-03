@@ -1,0 +1,44 @@
+[
+  {
+    "Model":"Blend_CatBoost_XGBoost",
+    "Kept":"No",
+    "Delete_Reason":"R2<0.75",
+    "ModelPath":"",
+    "ModelSizeMB":0.0,
+    "Val_RMSE":0.2959638394,
+    "Val_MAE":0.2367088904,
+    "Val_R2":0.5834830961,
+    "Test_RMSE":0.295806547,
+    "Test_MAE":0.2365600408,
+    "Test_R2":0.5830059204,
+    "Best_Params":"w_cat=0.70; cat={'loss_function': 'RMSE', 'iterations': 380, 'depth': 9, 'learning_rate': 0.04239073056437191, 'l2_leaf_reg': 15.73756671858212, 'random_strength': 0.20046233370608263, 'bagging_temperature': 0.3767093915505981, 'subsample': 0.9914678230728646, 'random_seed': 42, 'verbose': 0}; xgb={'objective': 'reg:squarederror', 'n_estimators': 958, 'learning_rate': 0.015263702186657763, 'max_depth': 5, 'min_child_weight': 8.082319397519246, 'subsample': 0.8826977998072113, 'colsample_bytree': 0.8968078825192173, 'reg_lambda': 2.2800217026963456, 'reg_alpha': 0.014336114592642097, 'tree_method': 'hist', 'n_jobs': -1, 'random_state': 42}"
+  },
+  {
+    "Model":"CatBoost_RandomSearch",
+    "Kept":"No",
+    "Delete_Reason":"R2<0.75",
+    "ModelPath":"",
+    "ModelSizeMB":0.0,
+    "Val_RMSE":0.2959772916,
+    "Val_MAE":0.2367128429,
+    "Val_R2":0.5834452321,
+    "Test_RMSE":0.2958121265,
+    "Test_MAE":0.2365636374,
+    "Test_R2":0.5829901898,
+    "Best_Params":"{'loss_function': 'RMSE', 'iterations': 380, 'depth': 9, 'learning_rate': 0.04239073056437191, 'l2_leaf_reg': 15.73756671858212, 'random_strength': 0.20046233370608263, 'bagging_temperature': 0.3767093915505981, 'subsample': 0.9914678230728646, 'random_seed': 42, 'verbose': 0}"
+  },
+  {
+    "Model":"XGBoost_RandomSearch",
+    "Kept":"No",
+    "Delete_Reason":"R2<0.75",
+    "ModelPath":"",
+    "ModelSizeMB":0.0,
+    "Val_RMSE":0.2960531252,
+    "Val_MAE":0.2367947996,
+    "Val_R2":0.5832318068,
+    "Test_RMSE":0.2959151311,
+    "Test_MAE":0.2366434336,
+    "Test_R2":0.5826997757,
+    "Best_Params":"{'objective': 'reg:squarederror', 'n_estimators': 958, 'learning_rate': 0.015263702186657763, 'max_depth': 5, 'min_child_weight': 8.082319397519246, 'subsample': 0.8826977998072113, 'colsample_bytree': 0.8968078825192173, 'reg_lambda': 2.2800217026963456, 'reg_alpha': 0.014336114592642097, 'tree_method': 'hist', 'n_jobs': -1, 'random_state': 42}"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "Model":"LinearRegression",
+    "ModelPath":"artifacts\/models\/LinearRegression.joblib",
+    "Val_RMSE":0.295954985,
+    "Val_MAE":0.2364957532,
+    "Val_R2":0.5856702648,
+    "Test_RMSE":0.2965046195,
+    "Test_MAE":0.2370358152,
+    "Test_R2":0.5816153983
+  },
+  {
+    "Model":"RandomForest",
+    "ModelPath":"artifacts\/models\/RandomForest.joblib",
+    "Val_RMSE":0.298976328,
+    "Val_MAE":0.239035633,
+    "Val_R2":0.5771674708,
+    "Test_RMSE":0.2994688685,
+    "Test_MAE":0.2395570557,
+    "Test_R2":0.5732081401
+  },
+  {
+    "Model":"ExtraTrees",
+    "ModelPath":"artifacts\/models\/ExtraTrees.joblib",
+    "Val_RMSE":0.2998695695,
+    "Val_MAE":0.2398554494,
+    "Val_R2":0.5746371316,
+    "Test_RMSE":0.300482782,
+    "Test_MAE":0.2404053734,
+    "Test_R2":0.5703132644
+  }
+]

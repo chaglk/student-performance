@@ -1,0 +1,32 @@
+[
+  {
+    "Model":"CatBoost_Optuna",
+    "Kept":"No",
+    "Delete_Reason":"R2<0.75",
+    "Best_Val_R2_From_Study":0.5827740881,
+    "ModelPath":"",
+    "ModelSizeMB":0.0,
+    "Val_RMSE":0.2960063059,
+    "Val_MAE":0.2368141072,
+    "Val_R2":0.5827740881,
+    "Test_RMSE":0.2959945477,
+    "Test_MAE":0.2367940145,
+    "Test_R2":0.582418783,
+    "Best_Params":"{'depth': 5, 'learning_rate': 0.011075647232699349, 'l2_leaf_reg': 5.049248646340418, 'iterations': 892, 'random_strength': 0.23156932013339837, 'bagging_temperature': 2.5231921145454437, 'subsample': 0.8565796280901268}"
+  },
+  {
+    "Model":"XGBoost_Optuna",
+    "Kept":"No",
+    "Delete_Reason":"R2<0.75",
+    "Best_Val_R2_From_Study":0.5819272995,
+    "ModelPath":"",
+    "ModelSizeMB":0.0,
+    "Val_RMSE":0.2963065301,
+    "Val_MAE":0.2370642275,
+    "Val_R2":0.5819272995,
+    "Test_RMSE":0.2962673016,
+    "Test_MAE":0.23699072,
+    "Test_R2":0.5816488266,
+    "Best_Params":"{'n_estimators': 696, 'learning_rate': 0.015167126917460142, 'max_depth': 5, 'min_child_weight': 1.8401930522356795, 'subsample': 0.9022768383017767, 'colsample_bytree': 0.7008966461959274, 'reg_lambda': 3.615977153631594, 'reg_alpha': 0.6792483916041017}"
+  }
+]
